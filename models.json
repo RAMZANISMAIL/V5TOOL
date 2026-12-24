@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "flasher": {
+    "name": "bln.exe",
+    "url": "https://drive.google.com/uc?export=download&id=YOUR_BLN_FILE_ID",
+    "sha256": "optional_hash_for_verification"
+  },
+  "models": [
+    {
+      "id": "E5576",
+      "name": "E5576-320.606.856",
+      "loader_file": "E5576.bin",
+      "loader_url": "https://drive.google.com/uc?export=download&id=YOUR_M126G_LOADER_ID",
+      "args": "-x2 E5576.bin"
+    },
+    {
+      "id": "E8372-320",
+      "name": "E8372",
+      "loader_file": "E8372.bin",
+      "loader_url": "https://drive.google.com/uc?export=download&id=YOUR_MF927U_LOADER_ID",
+      "args": "-x2 E8372.bin"
+    }
+  ]
+}
