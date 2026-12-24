@@ -2,7 +2,7 @@
   "version": "1.0",
   "flasher": {
     "name": "bln.exe",
-    "url": "https://drive.google.com/uc?export=download&id=YOUR_BLN_FILE_ID",
+    "url": "https://github.com/RAMZANISMAIL/V5TOOL/releases/download/v1.0/bln.exe",
     "sha256": "optional_hash_for_verification"
   },
   "models": [
@@ -10,7 +10,7 @@
       "id": "E5576",
       "name": "E5576-320.606.856",
       "loader_file": "E5576.bin",
-      "loader_url": "https://drive.google.com/uc?export=download&id=YOUR_M126G_LOADER_ID",
+      "loader_url": "https://github.com/RAMZANISMAIL/V5TOOL/releases/download/v1.0/E5576.bin",
       "args": "-x2 E5576.bin"
     },
     {
